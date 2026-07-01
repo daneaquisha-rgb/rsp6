@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projectile Motion Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <div>
+          <p class="eyebrow">Physics Interactive Learning Game</p>
+          <h1>Projectile Motion Lab</h1>
+          <p class="subtitle">Adjust the launch angle and speed to see how projectile motion works.</p>
+        </div>
+        <div class="hud">
+          <span id="score">Best range: 0 m</span>
+          <button id="reset" type="button">Reset Lab</button>
+        </div>
+      </header>
+
+      <section class="controls-panel">
+        <div class="control-card">
+          <label for="angle">Launch angle: <output id="angleValue">55°</output></label>
+          <input id="angle" type="range" min="10" max="80" value="55" />
+        </div>
+        <div class="control-card">
+          <label for="speed">Launch speed: <output id="speedValue">42 m/s</output></label>
+          <input id="speed" type="range" min="15" max="60" step="1" value="42" />
+        </div>
+        <div class="actions">
+          <button id="launch" type="button">Launch projectile</button>
+          <button id="teacher" class="secondary" type="button">Teacher mode: Off</button>
+          <button id="challenge" class="secondary" type="button">Try 45° challenge</button>
+        </div>
+      </section>
+
+      <div class="insight-grid">
+        <section class="info-card">
+          <h2>Teacher guide</h2>
+          <p id="lessonText">Set the launcher and press launch to begin exploring projectile motion.</p>
+        </section>
+        <section class="info-card">
+          <h2>Live values</h2>
+          <ul>
+            <li>Horizontal velocity: <span id="vxValue">0.0 m/s</span></li>
+            <li>Vertical velocity: <span id="vyValue">0.0 m/s</span></li>
+            <li>Estimated range: <span id="rangeValue">0.0 m</span></li>
+            <li>Flight time: <span id="timeValue">0.0 s</span></li>
+          </ul>
+        </section>
+      </div>
+
+      <canvas id="game" width="900" height="600"></canvas>
+      <p class="hint">Teacher mode explains the concepts while sound cues make the motion feel alive.</p>
+      <p class="group-credit">Group 3 - Research</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
